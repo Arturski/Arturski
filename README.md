@@ -1,31 +1,32 @@
 # Hi, I'm Arthur 👋
 
-**Engineer building agentic AI systems** — multi-agent orchestration, LLM tooling, and the infrastructure that makes agents practical to run and safe to trust. Strong background in web3 / blockchain engineering (Immutable zkEVM).
+**Solutions Architect & Solutions Engineer** — I work at the seam between customers and engineering: technical discovery, integration architecture, POC delivery, and partner enablement across APIs, SDKs, auth flows, and cloud. Currently **Senior Solutions Architect at [Immutable](https://www.immutable.com/)**, owning the partner lifecycle from pre-sales through go-live across EMEA.
 
-🔭 **Currently building [CrewForge](https://github.com/Arturski/CrewForge)** — an open-source visual studio for [CrewAI](https://github.com/crewAIInc/crewAI). Design multi-agent workflows in the browser, run them with live observability, then export a clean, portable CrewAI Python project. No lock-in.
+~15 years in tech — the last decade in solutions architecture, cloud operations / SRE, and developer-facing technical support. I stay hands-on by building (projects below).
 
-```text
-Agentic AI   →  multi-agent workflows · MCP integrations · RAG + knowledge graphs · LLM eval & cost tracking
-Web3         →  Solidity · Hardhat · Foundry · Immutable zkEVM · Passport auth · on-chain game mechanics
-Full-stack   →  Python · FastAPI · TypeScript · React · Next.js · Postgres · SQLite
-```
+### 🧭 What I do
 
-### 🚀 Featured projects
+- **Pre-sales & solutions** — technical discovery, scoping, POC delivery, partner workshops, enterprise onboarding
+- **Integration** — REST APIs & API lifecycle, SDK integration, OpenAPI, webhooks, OAuth / SAML / SSO
+- **Cloud & reliability** — AWS at production scale, Kubernetes, observability (Prometheus/Grafana/ELK), 24/7 on-call & incident response
+- **Automation** — Python & Bash, Ansible, Jenkins CI/CD
+
+### 🛠️ Things I've built (to stay close to the code)
 
 | Project | What it is |
 |---|---|
-| [⚒️ **CrewForge**](https://github.com/Arturski/CrewForge) | No-code visual studio for CrewAI — build, run, observe, and export multi-agent workflows (FastAPI + React 19) |
+| [⚒️ **CrewForge**](https://github.com/Arturski/CrewForge) | Open-source no-code studio for CrewAI — design, run, observe & export multi-agent workflows (FastAPI + React 19) |
 | [👽 **mysterypack**](https://github.com/Arturski/mysterypack) | End-to-end NFT mystery-pack demo on Immutable zkEVM: Passport auth, on-chain burn → webhook-driven reveal |
-| [🛒 **immutable-primary-sale**](https://github.com/Arturski/immutable-primary-sale) | Primary-sale backend: reservations, multi-phase stock locking, and reliable minting (Next.js + Prisma) |
+| [🛒 **immutable-primary-sale**](https://github.com/Arturski/immutable-primary-sale) | Primary-sale backend: reservations, multi-phase stock locking, reliable minting (Next.js + Prisma) |
 | [📖 **immutable-orderbook-cli**](https://github.com/Arturski/immutable-orderbook-cli) | TypeScript CLI for the Immutable orderbook — bulk list, soft/hard cancel, fetch listings |
 
-### 🧰 Tech I reach for
+### 🧰 Toolkit
 
-`Python` · `FastAPI` · `TypeScript` · `React` · `Next.js` · `CrewAI` · `LLMs / agents` · `Solidity` · `Hardhat` · `Foundry` · `Postgres` · `Docker`
+`REST APIs` · `OpenAPI` · `OAuth / SSO` · `AWS` · `Kubernetes` · `Python` · `Bash` · `Ansible` · `Prometheus` · `Grafana` · `Claude · MCP · RAG` · `Immutable zkEVM`
 
 ### 📫 Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/arthurfrancis/)
 - 🐙 [github.com/Arturski](https://github.com/Arturski)
 
-<sub>Open to remote AI Engineer & Forward-Deployed Engineer roles.</sub>
+<sub>Open to remote / EMEA-friendly roles across Solutions Engineering · Solutions Architecture · Implementation · Sales Engineering · SRE & Platform.</sub>
